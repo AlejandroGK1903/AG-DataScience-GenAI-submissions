@@ -39,6 +39,12 @@ Every notebook opens directly in Colab from the badge at the top of the file.
 | [4.01 – Linear Regression (statistics vs machine learning)](Assignment_3/4_01_Linear_Regression_%28statistics_vs_machine_learning%29_REVIEWED.ipynb) | Regression in statistics vs ML: train-test split, regularisation | 📘 Reviewed |
 | [4.02 – Logistic Regression](Assignment_3/4_02_Logistics_Regression_REVIEWED.ipynb) | Classification with logistic regression and a train-test split | 📘 Reviewed |
 
+### Assignment 4: Ensemble models
+| Notebook | Topic | Type |
+|---|---|---|
+| [5.01 – Random Forest and GBDT](Assignment_4/5_01_Random_Forest_and_GBDT_REVIEWED.ipynb) | Random Forest, GBDT and XGBoost compared on credit data | 📘 Reviewed |
+| [5.02 – Modelling Hackathon](Assignment_4/5_02_Modelling_Hackathon_COMPLETED.ipynb) | Predicting student pass/fail: tuned model comparison against a baseline | ✅ Exercise completed |
+
 ## Tools
 
 Python, pandas, NumPy, Matplotlib/Seaborn, scikit-learn, Google Colab.
