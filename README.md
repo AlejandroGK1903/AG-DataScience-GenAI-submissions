@@ -45,6 +45,14 @@ Every notebook opens directly in Colab from the badge at the top of the file.
 | [5.01 – Random Forest and GBDT](Assignment_4/5_01_Random_Forest_and_GBDT_REVIEWED.ipynb) | Random Forest, GBDT and XGBoost compared on credit data | 📘 Reviewed |
 | [5.02 – Modelling Hackathon](Assignment_4/5_02_Modelling_Hackathon_COMPLETED.ipynb) | Predicting student pass/fail: tuned model comparison against a baseline | ✅ Exercise completed |
 
+### Assignment 5: Neural networks and deep learning
+| Notebook | Topic | Type |
+|---|---|---|
+| [6.01 – Logistic Regression in PyTorch](Assignment_5/6_01_logistic_regression_in_pytorch_REVIEWED.ipynb) | Tensors, a PyTorch training loop and logistic regression | 📘 Reviewed |
+| [6.02 – Dense Neural Network](Assignment_5/6_02_DNN_101_COMPLETED.ipynb) | First DNN in PyTorch: more epochs and architecture tuning | ✅ Exercise completed |
+| [6.03 – ML in Practice](Assignment_5/6_03_ML_in_practice_REVIEWED.ipynb) | Class imbalance: class weights, undersampling, SMOTE | 📘 Reviewed |
+| [6.X – Fundamental Maths for Deep Learning](Assignment_5/6_X_fundamental_math_for_DL_REVIEWED.ipynb) | Optional: vectors, matrices, tensors and derivatives | 📘 Reviewed |
+
 ## Tools
 
 Python, pandas, NumPy, Matplotlib/Seaborn, scikit-learn, Google Colab.
@@ -52,3 +60,5 @@ Python, pandas, NumPy, Matplotlib/Seaborn, scikit-learn, Google Colab.
 ## Licence
 
 Released under the [MIT Licence](LICENSE).
+
+
