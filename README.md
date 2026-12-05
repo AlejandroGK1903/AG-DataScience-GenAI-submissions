@@ -57,7 +57,7 @@ Every notebook opens directly in Colab from the badge at the top of the file.
 
 | Notebook | What it covers | Status |
 |---|---|---|
-| [7.01 – Convolutional Neural Networks](Assignment_6/7_01_convolutional_neural_networks_REVIEWED.ipynb) | CNN in PyTorch for pneumonia x-rays, with early stopping | 📘 Reviewed |
+| [7.01 – Convolutional Neural Networks](Assignment_6/7_01_convolutional_neural_networks_REVIEWED.ipynb) | CNN in PyTorch for pneumonia x-rays, with early stopping | ✅ Completed |
 
 ## Tools
 
