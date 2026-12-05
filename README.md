@@ -60,6 +60,12 @@ Every notebook opens directly in Colab from the badge at the top of the file.
 | [7.01 – Convolutional Neural Networks](Assignment_6/7_01_convolutional_neural_networks_COMPLETED.ipynb) | CNN in PyTorch for pneumonia x-rays, with early stopping | ✅ Completed |
 | [7.X – Illustrated Self-Attention](Assignment_6/7_X_illustrated_self_attention_REVIEWED.ipynb) | Optional: self-attention step by step (keys, queries, values, softmax) | 📘 Reviewed |
 
+### Assignment 7: Transformers and fine-tuning
+
+| Notebook | Topic | Status |
+|---|---|---|
+| [8.01 – Transformers: Backbone and Fine-tuning](Assignment_7/8_01_Transformer_Backbone_and_Finetuning_COMPLETED.ipynb) | BERT on IMDB reviews: frozen backbone with a custom head vs full fine-tuning | ✅ Completed |
+
 ## Tools
 
 Python, pandas, NumPy, Matplotlib/Seaborn, scikit-learn, Google Colab.
