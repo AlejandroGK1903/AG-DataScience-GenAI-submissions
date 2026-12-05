@@ -53,11 +53,12 @@ Every notebook opens directly in Colab from the badge at the top of the file.
 | [6.03 – ML in Practice](Assignment_5/6_03_ML_in_practice_REVIEWED.ipynb) | Class imbalance: class weights, undersampling, SMOTE | 📘 Reviewed |
 | [6.X – Fundamental Maths for Deep Learning](Assignment_5/6_X_fundamental_math_for_DL_REVIEWED.ipynb) | Optional: vectors, matrices, tensors and derivatives | 📘 Reviewed |
 
-### Assignment 6: Convolutional neural networks
+### Assignment 6: Convolutional neural networks and Ilustrated self attention (optional)
 
-| Notebook | What it covers | Status |
+| Notebook | Topic | Status |
 |---|---|---|
-| [7.01 – Convolutional Neural Networks](Assignment_6/7_01_convolutional_neural_networks_REVIEWED.ipynb) | CNN in PyTorch for pneumonia x-rays, with early stopping | ✅ Completed |
+| [7.01 – Convolutional Neural Networks](Assignment_6/7_01_convolutional_neural_networks_COMPLETED.ipynb) | CNN in PyTorch for pneumonia x-rays, with early stopping | ✅ Completed |
+| [7.X – Illustrated Self-Attention](Assignment_6/7_X_illustrated_self_attention_REVIEWED.ipynb) | Optional: self-attention step by step (keys, queries, values, softmax) | 📘 Reviewed |
 
 ## Tools
 
